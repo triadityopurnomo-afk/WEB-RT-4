@@ -1,0 +1,386 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Beranda - RT 04 Website</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="assets/css/index.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg fixed-top">
+        <div class="container">
+            <a class="navbar-brand" href="index.php">
+                <i class="bi bi-house-heart-fill me-2"></i>RT 04
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link active" href="index.php">Beranda</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="profil.php">Profil</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="layanan.php">Layanan</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="laporan.php">Laporan</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero-section" id="home">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-7 fade-in">
+                    <h1 class="hero-title">Selamat Datang<br>RT 04 yang Harmonis</h1>
+                    <p class="hero-subtitle">Mewujudkan lingkungan yang aman, bersih, dan nyaman melalui semangat gotong royong dan transparansi dalam setiap pelayanan.</p>
+
+                    <div class="d-flex flex-wrap gap-3 mb-4">
+                        <a href="profil.php" class="interactive-btn">
+                            <i class="bi bi-people-fill"></i> Kenali Kami
+                        </a>
+                        <a href="layanan.php" class="interactive-btn" style="background: var(--gradient-secondary);">
+                            <i class="bi bi-gear-fill"></i> Layanan
+                        </a>
+                        <a href="laporan.php" class="interactive-btn" style="background: var(--gradient-secondary);">
+                            <i class="bi bi-cash-coin"></i> Keuangan
+                        </a>
+                    </div>
+                </div>
+
+                <div class="col-lg-5 fade-in delay-1">
+                    <div class="floating-element">
+                        <div class="hero-stats">
+                            <div class="hero-stat">
+                                <div class="stat-number" id="residentCount">167</div>
+                                <div class="stat-label">Warga Aktif</div>
+                            </div>
+                            <div class="hero-stat">
+                                <div class="stat-number">45</div>
+                                <div class="stat-label">Keluarga</div>
+                            </div>
+                            <div class="hero-stat">
+                                <div class="stat-number">35</div>
+                                <div class="stat-label">Tahun</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Main Content -->
+    <div class="container py-5">
+        <!-- Features Section -->
+        <div class="row mb-5 fade-in">
+            <div class="col-12 text-center mb-5">
+                <h2 class="section-title" style="color: var(--primary-color);">Layanan Unggulan RT 04</h2>
+                <p class="text-muted">Kami menyediakan berbagai layanan untuk kenyamanan warga</p>
+            </div>
+
+            <div class="features-grid">
+                <div class="feature-item fade-in">
+                    <div class="feature-icon">
+                        <i class="bi bi-file-earmark-text"></i>
+                    </div>
+                    <h4>Administrasi</h4>
+                    <p class="text-muted">Pelayanan administrasi cepat dan transparan</p>
+                </div>
+
+                <div class="feature-item fade-in delay-1">
+                    <div class="feature-icon">
+                        <i class="bi bi-shield-check"></i>
+                    </div>
+                    <h4>Keamanan</h4>
+                    <p class="text-muted">Sistem keamanan 24 jam dan patroli rutin</p>
+                </div>
+
+                <div class="feature-item fade-in delay-2">
+                    <div class="feature-icon">
+                        <i class="bi bi-tree"></i>
+                    </div>
+                    <h4>Kebersihan</h4>
+                    <p class="text-muted">Program kebersihan lingkungan terpadu</p>
+                </div>
+
+                <div class="feature-item fade-in delay-3">
+                    <div class="feature-icon">
+                        <i class="bi bi-heart-pulse"></i>
+                    </div>
+                    <h4>Kesehatan</h4>
+                    <p class="text-muted">Posyandu dan layanan kesehatan masyarakat</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="row g-4">
+            <!-- Berita & Pengumuman -->
+            <div class="col-lg-8">
+                <div class="animated-card mb-4 fade-in">
+                    <div class="d-flex align-items-center mb-4">
+                        <div class="card-icon">
+                            <i class="bi bi-newspaper"></i>
+                        </div>
+                        <div>
+                            <h3 class="mb-2">Berita & Pengumuman Terkini</h3>
+                            <p class="text-muted mb-0">Update terbaru dari lingkungan RT 04</p>
+                        </div>
+                    </div>
+
+                    <div id="newsContainer" class="row g-3">
+                        <!-- News items loaded by JavaScript -->
+                    </div>
+
+                    <div class="text-center mt-4">
+                        <button class="interactive-btn" onclick="loadMoreNews()">
+                            <i class="bi bi-plus-circle me-2"></i>Muat Lebih Banyak
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Quick Access -->
+                <div class="row g-3 fade-in delay-1">
+                    <div class="col-md-6">
+                        <div class="animated-card h-100 text-center cursor-pointer" onclick="location.href='profil.php'">
+                            <div class="card-icon mx-auto" style="background: var(--gradient-primary);">
+                                <i class="bi bi-people-fill"></i>
+                            </div>
+                            <h4>Profil RT 04</h4>
+                            <p class="text-muted">Kenali visi, misi, dan struktur organisasi RT 04</p>
+                            <div class="mt-3">
+                                <span class="badge bg-primary">Visi & Misi</span>
+                                <span class="badge bg-success ms-2">Struktur</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-6">
+                        <div class="animated-card h-100 text-center cursor-pointer" onclick="location.href='layanan.php'">
+                            <div class="card-icon mx-auto" style="background: var(--gradient-secondary);">
+                                <i class="bi bi-gear-fill"></i>
+                            </div>
+                            <h4>Layanan Warga</h4>
+                            <p class="text-muted">Akses berbagai layanan administrasi RT</p>
+                            <div class="mt-3">
+                                <span class="badge bg-info">Administrasi</span>
+                                <span class="badge bg-warning ms-2">Pengajuan</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Sidebar -->
+            <div class="col-lg-4">
+                <div class="sticky-sidebar">
+                    <!-- Jadwal Kegiatan -->
+                    <div class="animated-card mb-4 fade-in delay-2">
+                        <div class="d-flex align-items-center mb-4">
+                            <div class="card-icon" style="background: var(--gradient-secondary);">
+                                <i class="bi bi-calendar-check"></i>
+                            </div>
+                            <div>
+                                <h4 class="mb-0">Jadwal Kegiatan</h4>
+                                <small class="text-muted">Minggu ini</small>
+                            </div>
+                        </div>
+
+                        <div class="schedule-timeline" id="scheduleList">
+                            <!-- Schedule loaded by JavaScript -->
+                        </div>
+                    </div>
+
+                    <!-- Statistik -->
+                    <div class="animated-card mb-4 fade-in delay-3">
+                        <h4 class="mb-4"><i class="bi bi-graph-up me-2"></i>Statistik Warga</h4>
+                        <div class="counter-container">
+                            <div class="counter-item">
+                                <div class="counter-number">45</div>
+                                <small class="text-muted">Kepala Keluarga</small>
+                            </div>
+                            <div class="counter-item">
+                                <div class="counter-number">167</div>
+                                <small class="text-muted">Total Jiwa</small>
+                            </div>
+                            <div class="counter-item">
+                                <div class="counter-number">85</div>
+                                <small class="text-muted">Laki-laki</small>
+                            </div>
+                            <div class="counter-item">
+                                <div class="counter-number">82</div>
+                                <small class="text-muted">Perempuan</small>
+                            </div>
+                        </div>
+
+                        <div class="mt-4">
+                            <h6>Distribusi Usia</h6>
+                            <div class="progress-stack mt-2">
+                                <div class="d-flex justify-content-between small mb-1">
+                                    <span>Anak-anak</span>
+                                    <span>30%</span>
+                                </div>
+                                <div class="progress mb-3" style="height: 8px;">
+                                    <div class="progress-bar bg-success" style="width: 30%"></div>
+                                </div>
+
+                                <div class="d-flex justify-content-between small mb-1">
+                                    <span>Dewasa</span>
+                                    <span>55%</span>
+                                </div>
+                                <div class="progress mb-3" style="height: 8px;">
+                                    <div class="progress-bar bg-primary" style="width: 55%"></div>
+                                </div>
+
+                                <div class="d-flex justify-content-between small mb-1">
+                                    <span>Lansia</span>
+                                    <span>15%</span>
+                                </div>
+                                <div class="progress" style="height: 8px;">
+                                    <div class="progress-bar bg-warning" style="width: 15%"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Kontak Darurat -->
+                    <div class="emergency-card fade-in">
+                        <h4 class="mb-3"><i class="bi bi-exclamation-triangle-fill me-2"></i>Kontak Darurat</h4>
+                        <div class="mb-3">
+                            <h6 class="mb-1">Ketua RT</h6>
+                            <h3 class="fw-bold mb-0">0812-3456-7890</h3>
+                        </div>
+                        <div class="mb-3">
+                            <h6 class="mb-1">Pos Keamanan</h6>
+                            <h5 class="fw-bold mb-0">(021) 9876-5432</h5>
+                        </div>
+                        <button class="interactive-btn w-100" style="background: rgba(255,255,255,0.2);" onclick="showEmergencyModal()">
+                            <i class="bi bi-telephone-fill me-2"></i>Lihat Semua Kontak
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-4 mb-4">
+                    <h4 class="fw-bold mb-4"><i class="bi bi-house-heart-fill me-2"></i>RT 04</h4>
+                    <p>Kompleks Perumahan Taman Wisma Asri, Kelurahan Teluk Pucung, Kecamatan Bekasi Utara, Kota Bekasi</p>
+                    <div class="d-flex align-items-center gap-3 mb-3">
+                        <div class="bg-primary bg-opacity-25 p-2 rounded">
+                            <i class="bi bi-telephone-fill text-white"></i>
+                        </div>
+                        <div>
+                            <div class="fw-bold">Telepon</div>
+                            <div class="text-white-50">(021) 1234-5678</div>
+                        </div>
+                    </div>
+                    <div class="d-flex align-items-center gap-3">
+                        <div class="bg-success bg-opacity-25 p-2 rounded">
+                            <i class="bi bi-whatsapp text-white"></i>
+                        </div>
+                        <div>
+                            <div class="fw-bold">WhatsApp</div>
+                            <div class="text-white-50">0812-3456-7890</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 mb-4">
+                    <h5 class="fw-bold mb-4">Menu Cepat</h5>
+                    <div class="d-flex flex-column gap-3">
+                        <a href="index.php" class="d-flex align-items-center">
+                            <i class="bi bi-house me-2"></i> Beranda
+                        </a>
+                        <a href="profil.php" class="d-flex align-items-center">
+                            <i class="bi bi-people me-2"></i> Profil RT
+                        </a>
+                        <a href="layanan.php" class="d-flex align-items-center">
+                            <i class="bi bi-gear me-2"></i> Layanan
+                        </a>
+                        <a href="laporan.php" class="d-flex align-items-center">
+                            <i class="bi bi-cash-coin me-2"></i> Laporan Keuangan
+                        </a>
+                    </div>
+                </div>
+                <div class="col-lg-4 mb-4">
+                    <h5 class="fw-bold mb-4">Jam Layanan</h5>
+                    <div class="bg-dark p-3 rounded">
+                        <div class="d-flex justify-content-between mb-3 pb-3 border-bottom border-secondary">
+                            <span class="text-white-50">Senin - Jumat</span>
+                            <span class="text-white">08:00 - 16:00</span>
+                        </div>
+                        <div class="d-flex justify-content-between mb-3 pb-3 border-bottom border-secondary">
+                            <span class="text-white-50">Sabtu</span>
+                            <span class="text-white">08:00 - 12:00</span>
+                        </div>
+                        <div class="d-flex justify-content-between">
+                            <span class="text-white-50">Minggu</span>
+                            <span class="text-success">Prioritas Darurat</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <hr class="mt-4 mb-4 border-secondary">
+            <div class="text-center">
+                <p class="mb-2">&copy; 2024 RT 04. Hak Cipta Dilindungi.</p>
+                <small class="text-white-50">Website Resmi Rukun Tetangga 04 | Dibangun dengan semangat gotong royong</small>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Emergency Modal -->
+    <div class="modal fade" id="emergencyModal" tabindex="-1">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <div class="modal-header bg-danger text-white">
+                    <h5 class="modal-title"><i class="bi bi-exclamation-triangle-fill me-2"></i>Kontak Darurat</h5>
+                    <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body">
+                    <div class="alert alert-danger">
+                        <h6><i class="bi bi-telephone-fill me-2"></i>Ketua RT</h6>
+                        <h4 class="fw-bold">0812-3456-7890</h4>
+                        <small class="text-muted">24/7 Available</small>
+                    </div>
+                    <div class="alert alert-warning">
+                        <h6><i class="bi bi-shield-fill me-2"></i>Pos Keamanan</h6>
+                        <h4 class="fw-bold">(021) 9876-5432</h4>
+                    </div>
+                    <div class="alert alert-info">
+                        <h6><i class="bi bi-ambulance me-2"></i>Ambulans</h6>
+                        <h4 class="fw-bold">119</h4>
+                    </div>
+                    <div class="alert alert-success">
+                        <h6><i class="bi bi-fire me-2"></i>Pemadam Kebakaran</h6>
+                        <h4 class="fw-bold">113</h4>
+                    </div>
+                    <div class="alert alert-primary">
+                        <h6><i class="bi bi-hospital me-2"></i>Puskesmas Terdekat</h6>
+                        <h5 class="fw-bold">(021) 8765-4321</h5>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- JavaScript -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="assets/js/index.js"></script>
+</body>
+</html>
+
+
